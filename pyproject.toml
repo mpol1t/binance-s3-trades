@@ -15,7 +15,7 @@ repository = "https://github.com/mpolit/binance-s3-trades"
 
 [tool.poetry.dependencies]
 python = "^3.13"
-boto3 = "1.44.23"
+boto3 = "1.45.0"
 typer = "^0.29.3"
 
 [tool.poetry.group.test.dependencies]
